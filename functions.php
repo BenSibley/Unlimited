@@ -344,6 +344,7 @@ if (!function_exists('unlimited_social_array')) {
     {
         $social_sites = array(
             'twitter'       => 'unlimited_twitter_profile',
+            'bluesky'       => 'unlimited_bluesky_profile',
             'facebook'      => 'unlimited_facebook_profile',
             'instagram'     => 'unlimited_instagram_profile',
             'linkedin'      => 'unlimited_linkedin_profile',
